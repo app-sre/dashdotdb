@@ -1,7 +1,7 @@
 ##############
 # base image #
 ##############
-FROM registry.access.redhat.com/ubi9/python-314@sha256:0390aa32a22acd8da70b09dda3049572d99ff1b1329abcce46fe1fa8093c45ee AS base
+FROM registry.access.redhat.com/ubi9/python-314@sha256:97112ae9d6ef3de73e6b22d861917932335ed5b40dc05f767fcc78d0e27d8038 AS base
 
 ENV FLASK_APP=dashdotdb
 
